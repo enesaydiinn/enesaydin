@@ -8,7 +8,6 @@ import { useState } from "react";
 
 import { siteConfig } from "@/data/site";
 import { cn } from "@/lib/utils";
-import { ButtonLink } from "@/components/ButtonLink";
 
 const sectionNavigation = [
   { label: "Ana Sayfa", href: "/#anasayfa" },
@@ -60,20 +59,15 @@ export function Header() {
           })}
         </nav>
 
-        <div className="flex items-center gap-2">
-          <ButtonLink href={siteConfig.linkedin} target="_blank" className="hidden px-4 py-2.5 sm:inline-flex">
-            LinkedIn Profilim
-          </ButtonLink>
-          <button
-            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-brand-line text-brand-ink transition hover:border-brand-blue hover:text-brand-blue xl:hidden"
-            type="button"
-            aria-label={isOpen ? "Menüyü kapat" : "Menüyü aç"}
-            aria-expanded={isOpen}
-            onClick={() => setIsOpen((value) => !value)}
-          >
-            {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
-        </div>
+        <button
+          className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-brand-line text-brand-ink transition hover:border-brand-blue hover:text-brand-blue xl:hidden"
+          type="button"
+          aria-label={isOpen ? "Menüyü kapat" : "Menüyü aç"}
+          aria-expanded={isOpen}
+          onClick={() => setIsOpen((value) => !value)}
+        >
+          {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+        </button>
       </div>
 
       {isOpen ? (
@@ -95,9 +89,6 @@ export function Header() {
                 </Link>
               );
             })}
-            <ButtonLink href={siteConfig.linkedin} target="_blank" className="mt-2 w-full sm:hidden">
-              LinkedIn Profilim
-            </ButtonLink>
           </nav>
         </div>
       ) : null}
