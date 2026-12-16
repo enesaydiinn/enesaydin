@@ -6,7 +6,7 @@ export const corporateTrainings = [
     category: "CBAP İş Analizi",
     image: "/images/cbap-is-analizi-icisleri.jpeg",
     description:
-      "Ekiplerin üretken yapay zeka araçlarını güvenli, ölçülebilir ve iş sonuçlarına bağlı şekilde kullanmasını sağlayan uygulamalı eğitim."
+      "İş analizi, paydaş ihtiyaçları, gereksinim toplama ve çözüm değerlendirme başlıklarını CBAP çerçevesinde ele alan eğitim çalışması."
   },
   {
     slug: "proje-yonetimi-temelleri",
@@ -24,7 +24,7 @@ export const corporateTrainings = [
     category: "ISTQB",
     image: "/images/pmp-hazirlik-teias.png",
     description:
-      "PMP sınav yaklaşımı, PMBOK kavramları, çevik pratikler ve örnek soru çözüm tekniklerini kapsayan odaklı hazırlık eğitimi."
+      "Yazılım testinin temelleri, test tasarımı, hata yönetimi ve kalite güvencesi başlıklarını ISTQB çerçevesinde ele alan eğitim."
   },
   {
     slug: "agile-scrum",
@@ -34,7 +34,7 @@ export const corporateTrainings = [
     categories: ["BPMN", "JIRA"],
     image: "/images/cevik-scrum-online-toplanti.png",
     description:
-      "Scrum rolleri, ritüelleri, backlog yönetimi ve hibrit proje modellerini ekiplerin günlük çalışma düzenine bağlayan eğitim."
+      "İş süreçlerinin BPMN ile modellenmesi ve Jira üzerinde iş akışı, görev ve takip süreçlerinin yönetilmesine odaklanan eğitim."
   },
   {
     slug: "devsecops",
@@ -43,7 +43,7 @@ export const corporateTrainings = [
     category: "PSM",
     image: "/images/devsecops-tsk.jpeg",
     description:
-      "Scrum rolleri, ritüelleri, backlog yönetimi ve hibrit proje modellerini ekiplerin günlük çalışma düzenine bağlayan eğitim."
+      "Çevik değerler, Scrum uygulamaları ve ekipler arası iş birliğinin günlük süreçlere uyarlanmasını ele alan eğitim."
   },
   {
     slug: "yazilim-test-surecleri",

@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Kurumsal Eğitimler",
   description:
-    "Yapay zeka, proje yönetimi, PMP, çevik yaklaşım, DevSecOps, yazılım test, iş analizi ve dijital dönüşüm alanlarında kurumsal eğitimler.",
+    "Enes Aydın'ın yapay zeka, proje yönetimi, PMP, çevik yaklaşım, DevSecOps ve yazılım testi alanlarındaki kurumsal eğitim çalışmaları.",
   alternates: {
     canonical: "/kurumsal-egitimler"
   }
@@ -28,8 +28,7 @@ const courseSchema = corporateTrainings.map((course) => ({
     sameAs: siteConfig.baseUrl
   },
   image: absoluteUrl(course.image),
-  about: course.category,
-  url: absoluteUrl(`/iletisim?egitim=${course.slug}`)
+  about: course.category
 }));
 
 export default function CorporateTrainingsPage() {
@@ -41,12 +40,11 @@ export default function CorporateTrainingsPage() {
           <Breadcrumbs items={[{ label: "Kurumsal Eğitimler", href: "/kurumsal-egitimler" }]} />
           <SectionHeading
             eyebrow="Kurumsal Eğitimler"
-            title="Ekiplerinize özel teknoloji ve proje yönetimi programları"
-            description="Her eğitim; kurum hedefi, ekip profili, süreç olgunluğu ve beklenen iş çıktısına göre uyarlanabilir şekilde tasarlanır."
+            title="Teknoloji ve proje yönetimi eğitimlerim"
+            description="Kurum ve ekiplerle yürüttüğüm eğitim çalışmalarından seçili örnekler; konu başlıkları ve uygulama alanları."
             level={1}
           />
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="/iletisim">Eğitim Talep Et</ButtonLink>
             <ButtonLink href="/referanslar" variant="secondary">
               Referansları İncele
             </ButtonLink>

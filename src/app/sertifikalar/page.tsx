@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { ButtonLink } from "@/components/ButtonLink";
 import { CertificationCard } from "@/components/CertificationCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { certifications } from "@/data/site";
@@ -23,13 +22,10 @@ export default function CertificationsPage() {
           <Breadcrumbs items={[{ label: "Sertifikalar", href: "/sertifikalar" }]} />
           <SectionHeading
             eyebrow="Sertifikalar"
-            title="Eğitim ve danışmanlık yaklaşımını güçlendiren yetkinlikler"
+            title="Uzmanlığımı destekleyen yetkinlikler"
             description="Sertifikalar proje yönetimi, çevik çalışma, yazılım kalite süreçleri, uluslararası iletişim ve akademik altyapı alanlarını destekler."
             level={1}
           />
-          <ButtonLink href="/iletisim" className="mt-8 w-fit">
-            Eğitim Talep Et
-          </ButtonLink>
         </div>
       </section>
 

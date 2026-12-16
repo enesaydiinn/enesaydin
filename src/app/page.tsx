@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Award, BookOpen, CheckCircle2, GraduationCap, ShieldCheck, Sparkles } from "lucide-react";
+import { Award, CheckCircle2, GraduationCap, Linkedin, ShieldCheck, Sparkles } from "lucide-react";
 
 import { BlogCard } from "@/components/BlogCard";
 import { ButtonLink } from "@/components/ButtonLink";
@@ -23,9 +23,9 @@ import {
 } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Kurumsal Teknoloji ve Proje Yönetimi Eğitimleri",
+  title: siteConfig.title,
   description:
-    "Enes Aydın ile proje yönetimi, yapay zeka, yazılım süreçleri ve dijital dönüşüm alanlarında kurumsal eğitim programları.",
+    "Enes Aydın'ın proje yönetimi, yapay zeka, yazılım süreçleri, dijital dönüşüm ve eğitim alanlarındaki deneyimi ve çalışmaları.",
   alternates: {
     canonical: "/"
   }
@@ -51,17 +51,17 @@ export default function HomePage() {
               <span>Proje Yöneticisi · Teknoloji Danışmanı · Kurumsal Eğitmen</span>
             </div>
             <h1 className="font-display text-3xl font-extrabold leading-tight text-brand-navy sm:text-5xl lg:text-6xl">
-              Kurumları Geleceğe Taşıyoruz
+              Enes Aydın
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-brand-muted">
-              Enes Aydın; proje yönetimi, teknoloji danışmanlığı, yapay zeka,
-              yazılım süreçleri ve dijital dönüşüm alanlarında kurumlara uygulanabilir,
-              ölçülebilir ve sonuç odaklı eğitimler sunar.
+              Proje yönetimi, teknoloji, yapay zeka, yazılım süreçleri ve dijital
+              dönüşüm alanlarındaki deneyimimi; çalışmalarımı, eğitim içeriklerimi
+              ve mesleki birikimimi burada paylaşıyorum.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/iletisim">Kurumsal Eğitim Talep Et</ButtonLink>
+              <ButtonLink href="/#hakkimda">Hakkımda</ButtonLink>
               <ButtonLink href="/#kurumsal-egitimler" variant="secondary">
-                Eğitimleri İncele
+                Çalışmaları İncele
               </ButtonLink>
             </div>
           </div>
@@ -106,8 +106,8 @@ export default function HomePage() {
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
               eyebrow="Kurumsal Eğitimler"
-              title="Öne çıkan eğitim başlıkları"
-              description="Kurumunuzun hedeflerine, ekip olgunluğuna ve sektör dinamiklerine göre uyarlanabilen pratik programlar."
+              title="Kurumsal eğitim deneyimim"
+              description="Farklı kurum ve ekiplerle yürüttüğüm teknoloji ve proje yönetimi eğitimlerinden seçili başlıklar."
             />
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -139,8 +139,8 @@ export default function HomePage() {
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
               eyebrow="Konferanslar"
-              title="Kurumsal etkinlikler için güçlü konuşma başlıkları"
-              description="Yapay zeka, proje yönetimi, DevSecOps ve dijital dönüşüm konularında sahneye uygun, güven veren konferans içerikleri."
+              title="Konferans ve etkinlik çalışmaları"
+              description="Yapay zeka, proje yönetimi, DevSecOps ve dijital dönüşüm üzerine katıldığım etkinliklerden örnekler."
             />
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -170,28 +170,28 @@ export default function HomePage() {
           <div>
             <SectionHeading
               eyebrow="Hakkımda"
-              title="Teknik altyapıyı iş hedeflerine bağlayan eğitim yaklaşımı"
-              description="Proje yöneticiliği, teknoloji danışmanlığı ve kurumsal eğitmenlik deneyimini bir araya getirerek ekiplerin uygulayabileceği programlar tasarlar."
+              title="Teknik altyapı ve iş hedefleri arasında"
+              description="Proje yönetimi, teknoloji ve eğitim alanlarındaki deneyimimi bir araya getiren profesyonel yolculuğum."
             />
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/hakkimda" variant="secondary">
                 Hakkımda
               </ButtonLink>
               <ButtonLink
-                href={siteConfig.cvHref}
+                href={siteConfig.linkedin}
                 variant="dark"
-                icon={<BookOpen className="h-4 w-4" aria-hidden="true" />}
+                icon={<Linkedin className="h-4 w-4" aria-hidden="true" />}
                 target="_blank"
               >
-                CV İndir
+                LinkedIn Profilim
               </ButtonLink>
             </div>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             {[
-              { icon: ShieldCheck, title: "PMP odaklı proje yönetimi", text: "Standartları günlük proje kararlarına dönüştüren içerik." },
-              { icon: Sparkles, title: "Yapay zeka farkındalığı", text: "Departmanlara özel uygulanabilir kullanım senaryoları." },
-              { icon: GraduationCap, title: "Kurumsal eğitim tasarımı", text: "Ölçülebilir çıktılar ve kurum ihtiyaçlarına göre program." },
+              { icon: ShieldCheck, title: "PMP odaklı proje yönetimi", text: "Standartları günlük proje kararlarına dönüştürme deneyimi." },
+              { icon: Sparkles, title: "Yapay zeka farkındalığı", text: "Farklı ekiplerde uygulanan kullanım senaryoları." },
+              { icon: GraduationCap, title: "Kurumsal eğitim tasarımı", text: "Kurum ihtiyaçlarına göre geliştirilmiş programlar." },
               { icon: Award, title: "Sertifikalı uzmanlık", text: "PMP, PSM, ISTQB ve akademik çalışma altyapısı." }
             ].map((item) => (
               <div key={item.title} className="rounded-lg border border-brand-line bg-brand-canvas p-5">
@@ -229,7 +229,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Blog"
             title="Proje yönetimi ve teknoloji gündeminden notlar"
-            description="Kurumsal eğitimlerde sık karşılaşılan konulara yönelik kısa, uygulanabilir ve SEO dostu içerikler."
+            description="Proje yönetimi, yapay zeka ve teknoloji üzerine mesleki gözlemlerim ve uygulamaya dönük yazılarım."
           />
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {blogPosts.slice(0, 3).map((post) => (
@@ -239,19 +239,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="iletisim" className="scroll-mt-24 border-y border-brand-line bg-white py-16">
+      <section className="border-y border-brand-line bg-white py-16">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
           <div>
-            <p className="text-sm font-semibold uppercase text-brand-blue">Kurumunuz İçin Eğitim Planlayalım</p>
+            <p className="text-sm font-semibold uppercase text-brand-blue">Profesyonel Profil</p>
             <h2 className="mt-3 font-display text-3xl font-bold text-brand-navy md:text-4xl">
-              Size özel eğitim programı oluşturalım
+              Deneyimimi yakından inceleyin
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-7 text-brand-muted">
-              Ekip yapınızı, hedeflerinizi ve mevcut olgunluk seviyenizi birlikte değerlendirip uygulanabilir bir eğitim planı hazırlayalım.
+              Kariyer yolculuğum, uzmanlık alanlarım ve sertifikalarımla ilgili ayrıntılar Hakkımda sayfasında.
             </p>
           </div>
-          <ButtonLink href="/iletisim" variant="primary">
-            Kurumsal Eğitim Teklifi Al
+          <ButtonLink href="/hakkimda" variant="primary">
+            Profilimi İncele
           </ButtonLink>
         </div>
       </section>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Building2, CalendarDays, Tag } from "lucide-react";
 
 type CourseCardProps = {
@@ -13,15 +12,9 @@ type CourseCardProps = {
     image: string;
     slug?: string;
   };
-  ctaLabel?: string;
-  ctaHref?: string;
 };
 
-export function CourseCard({
-  course,
-  ctaLabel = "Benzer Eğitim Talep Et",
-  ctaHref = `/iletisim?egitim=${encodeURIComponent(course.slug ?? course.title)}`
-}: CourseCardProps) {
+export function CourseCard({ course }: CourseCardProps) {
   const categoryBadges = course.categories ?? [course.category];
 
   return (
@@ -61,12 +54,6 @@ export function CourseCard({
           {course.title}
         </h3>
         <p className="mt-3 flex-1 text-sm leading-6 text-brand-muted">{course.description}</p>
-        <Link
-          href={ctaHref}
-          className="mt-5 inline-flex min-h-10 items-center justify-center rounded-md border border-brand-line px-4 py-2 text-sm font-semibold text-brand-ink transition hover:border-brand-blue hover:text-brand-blue"
-        >
-          {ctaLabel}
-        </Link>
       </div>
     </article>
   );

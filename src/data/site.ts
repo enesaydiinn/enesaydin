@@ -12,20 +12,14 @@ export const siteConfig = {
   logo: "/logo-ea.png",
   profilePhoto: "/images/enes-aydin-profile.jpeg",
   profilePhotoAlt: "Enes Aydın profesyonel profil fotoğrafı",
-  title: "Enes Aydın | Kurumsal Teknoloji ve Proje Yönetimi Eğitimleri",
+  title: "Enes Aydın | Proje Yöneticisi ve Teknoloji Profesyoneli",
   description:
-    "Enes Aydın; proje yönetimi, teknoloji danışmanlığı, kurumsal yapay zeka eğitimi ve dijital dönüşüm alanlarında kurumlara sonuç odaklı eğitimler sunar.",
-  phone: "0850 XXX XX XX",
-  phoneHref: "tel:0850XXXXXXX",
-  whatsappHandle: "enesaydin29",
-  whatsappHref: "https://wa.me/enesaydin29",
-  email: "enes@cenglab.com",
+    "Enes Aydın'ın proje yönetimi, teknoloji, yapay zeka, yazılım süreçleri ve kurumsal eğitim alanlarındaki deneyimi, çalışmaları ve sertifikaları.",
   linkedin: "https://www.linkedin.com/in/enesaydin29/",
   linkedinHandle: "enesaydin29",
   instagram: "https://www.instagram.com/cenglab/",
   youtube: "https://www.youtube.com/@cenglab",
-  x: "https://x.com/cenglab",
-  cvHref: "https://www.linkedin.com/in/enesaydin29/"
+  x: "https://x.com/cenglab"
 };
 
 export const navigation = [
@@ -34,8 +28,7 @@ export const navigation = [
   { label: "Online Eğitimler", href: "/online-egitimler" },
   { label: "Referanslar", href: "/referanslar" },
   { label: "Hakkımda", href: "/hakkimda" },
-  { label: "Blog", href: "/blog" },
-  { label: "İletişim", href: "/iletisim" }
+  { label: "Blog", href: "/blog" }
 ];
 
 export const trustIndicators = [

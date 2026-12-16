@@ -23,12 +23,11 @@ export default function ConferencesPage() {
           <Breadcrumbs items={[{ label: "Konferanslar", href: "/konferanslar" }]} />
           <SectionHeading
             eyebrow="Konferanslar"
-            title="Prestijli etkinlikler için teknoloji ve dönüşüm konuşmaları"
-            description="Kurum içi zirveler, yönetici buluşmaları, teknoloji etkinlikleri ve profesyonel topluluklar için sahne/etkinlik formatına uygun konuşma başlıkları."
+            title="Teknoloji ve dönüşüm etkinlikleri"
+            description="Katıldığım kurumsal buluşmalar, teknoloji etkinlikleri ve profesyonel topluluk çalışmalarından örnekler."
             level={1}
           />
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="/iletisim">Konferans Talep Et</ButtonLink>
             <ButtonLink href="/referanslar" variant="secondary">
               Referansları Gör
             </ButtonLink>

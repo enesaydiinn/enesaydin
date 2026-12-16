@@ -16,8 +16,7 @@ const sectionNavigation = [
   { label: "Online Eğitimler", href: "/#online-egitimler" },
   { label: "Referanslar", href: "/#referanslar" },
   { label: "Hakkımda", href: "/#hakkimda" },
-  { label: "Blog", href: "/#blog" },
-  { label: "İletişim", href: "/#iletisim" }
+  { label: "Blog", href: "/#blog" }
 ];
 
 export function Header() {
@@ -62,8 +61,8 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <ButtonLink href="/iletisim" className="hidden px-4 py-2.5 sm:inline-flex">
-            Eğitim Talep Et
+          <ButtonLink href={siteConfig.linkedin} target="_blank" className="hidden px-4 py-2.5 sm:inline-flex">
+            LinkedIn Profilim
           </ButtonLink>
           <button
             className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-brand-line text-brand-ink transition hover:border-brand-blue hover:text-brand-blue xl:hidden"
@@ -96,8 +95,8 @@ export function Header() {
                 </Link>
               );
             })}
-            <ButtonLink href="/iletisim" className="mt-2 w-full sm:hidden">
-              Eğitim Talep Et
+            <ButtonLink href={siteConfig.linkedin} target="_blank" className="mt-2 w-full sm:hidden">
+              LinkedIn Profilim
             </ButtonLink>
           </nav>
         </div>

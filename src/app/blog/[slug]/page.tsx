@@ -76,12 +76,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       url: siteConfig.baseUrl
     },
     publisher: {
-      "@type": "Organization",
-      name: siteConfig.name,
-      logo: {
-        "@type": "ImageObject",
-        url: absoluteUrl(siteConfig.logo)
-      }
+      "@id": `${siteConfig.baseUrl}/#person`
     },
     mainEntityOfPage: absoluteUrl(`/blog/${post.slug}`)
   };
@@ -131,13 +126,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
           <div className="mt-10 rounded-lg border border-brand-line bg-brand-canvas p-6">
             <h2 className="font-display text-2xl font-bold text-brand-navy">
-              Kurumunuz için bu başlıkta eğitim planlayalım
+              Yazar hakkında
             </h2>
             <p className="mt-3 text-sm leading-6 text-brand-muted">
-              İçeriği ekip seviyenize, sektörünüze ve hedeflediğiniz çıktılara göre birlikte netleştirebiliriz.
+              Enes Aydın'ın proje yönetimi, teknoloji ve eğitim alanlarındaki deneyimini inceleyin.
             </p>
-            <ButtonLink href="/iletisim" className="mt-5 w-fit">
-              Eğitim Talep Et
+            <ButtonLink href="/hakkimda" className="mt-5 w-fit">
+              Profili İncele
             </ButtonLink>
           </div>
         </div>

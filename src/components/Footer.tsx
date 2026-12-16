@@ -1,7 +1,6 @@
 import Link from "next/link";
-import { Instagram, Linkedin, Mail, Youtube } from "lucide-react";
+import { Instagram, Linkedin, Youtube } from "lucide-react";
 
-import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { navigation, siteConfig } from "@/data/site";
 
 const socialLinks = [
@@ -34,8 +33,8 @@ export function Footer() {
         <div>
           <p className="font-display text-2xl font-bold text-brand-navy">{siteConfig.name}</p>
           <p className="mt-3 max-w-md text-sm leading-6 text-brand-muted">
-            Proje yönetimi, teknoloji danışmanlığı, yapay zeka ve kurumsal eğitim
-            programlarıyla kurumların dönüşüm yolculuğuna eşlik eder.
+            Proje yönetimi, teknoloji, yapay zeka ve kurumsal eğitim alanlarındaki
+            deneyim ve çalışmalarımı burada paylaşıyorum.
           </p>
         </div>
         <div>
@@ -53,20 +52,14 @@ export function Footer() {
           </div>
         </div>
         <div>
-          <h2 className="text-sm font-semibold uppercase text-brand-navy">İletişim</h2>
+          <h2 className="text-sm font-semibold uppercase text-brand-navy">Profil</h2>
           <div className="mt-4 space-y-3 text-sm text-brand-muted">
-            <a className="flex items-center gap-2 transition hover:text-emerald-600" href={siteConfig.whatsappHref} target="_blank" rel="noreferrer">
-              <WhatsAppIcon className="h-5 w-5" />
-              {siteConfig.whatsappHandle}
-            </a>
-            <a className="flex items-center gap-2 transition hover:text-brand-blue" href={`mailto:${siteConfig.email}`}>
-              <Mail className="h-4 w-4" aria-hidden="true" />
-              {siteConfig.email}
-            </a>
             <a className="flex items-center gap-2 transition hover:text-brand-blue" href={siteConfig.linkedin} target="_blank" rel="noreferrer">
               <Linkedin className="h-4 w-4" aria-hidden="true" />
-              {siteConfig.linkedinHandle}
+              LinkedIn profili
             </a>
+            <Link className="block transition hover:text-brand-blue" href="/hakkimda">Hakkımda</Link>
+            <Link className="block transition hover:text-brand-blue" href="/sertifikalar">Sertifikalarım</Link>
           </div>
         </div>
       </div>
@@ -80,7 +73,7 @@ export function Footer() {
             aria-label="Sosyal medya hesapları"
           >
             <span className="text-xs font-semibold uppercase tracking-wide text-brand-navy">
-              Bizi takip edin
+              Sosyal profiller
             </span>
             {socialLinks.map((social) => {
               const Icon = social.icon;

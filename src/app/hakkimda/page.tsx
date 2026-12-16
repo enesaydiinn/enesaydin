@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { CheckCircle2, Download } from "lucide-react";
+import { CheckCircle2, Linkedin } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ButtonLink } from "@/components/ButtonLink";
@@ -61,12 +61,12 @@ export default function AboutPage() {
               </p>
             </div>
             <ButtonLink
-              href={siteConfig.cvHref}
-              icon={<Download className="h-4 w-4" aria-hidden="true" />}
+              href={siteConfig.linkedin}
+              icon={<Linkedin className="h-4 w-4" aria-hidden="true" />}
               className="mt-8"
               target="_blank"
             >
-              CV İndir
+              LinkedIn Profilim
             </ButtonLink>
           </div>
         </div>
@@ -77,7 +77,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Başarı Alanları"
             title="Uzmanlığı destekleyen temel başlıklar"
-            description="Eğitim içerikleri teknik doğruluk, saha pratiği ve kurumsal uygulanabilirlik dengesinde tasarlanır."
+            description="Proje yönetimi, teknoloji ve eğitim deneyimimi şekillendiren çalışma alanları."
           />
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {achievementAreas.map((area) => (
